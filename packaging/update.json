@@ -1,10 +1,10 @@
 {
-  "version": "0.2.0",
-  "notes": "First packaged release.",
+  "version": "0.2.1",
+  "notes": "Windows setup installs the VLC libraries on 64-bit Windows and on Windows on ARM.",
   "files": {
-    "windows-x86_64": "https://github.com/Montana-0/Hearth/releases/download/v0.2.0/Hearth-x64.exe",
-    "windows-aarch64": "https://github.com/Montana-0/Hearth/releases/download/v0.2.0/Hearth-arm64.exe",
-    "linux-x86_64": "https://github.com/Montana-0/Hearth/releases/download/v0.2.0/Hearth.AppImage",
+    "windows-x86_64": "https://github.com/Montana-0/Hearth/releases/download/v0.2.1/Hearth-x64.exe",
+    "windows-aarch64": "https://github.com/Montana-0/Hearth/releases/download/v0.2.1/Hearth-arm64.exe",
+    "linux-x86_64": "https://github.com/Montana-0/Hearth/releases/download/v0.2.1/Hearth.AppImage",
     "linux-aarch64": ""
   }
 }
